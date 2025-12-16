@@ -1,0 +1,80 @@
+@import './Page.css';
+
+.about-card {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.about-card h2 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+.version {
+  text-align: center;
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.about-section {
+  margin-bottom: 30px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.about-section:last-child {
+  border-bottom: none;
+}
+
+.about-section h3 {
+  color: #667eea;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.about-section p {
+  color: #555;
+  line-height: 1.8;
+  margin: 10px 0;
+}
+
+.about-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.about-section li {
+  color: #555;
+  padding: 8px 0;
+  padding-left: 25px;
+  position: relative;
+}
+
+.about-section li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.links-list li {
+  margin-bottom: 10px;
+}
+
+.links-list a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.links-list a:hover {
+  color: #764ba2;
+  text-decoration: underline;
+}
